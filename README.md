@@ -1,3 +1,5 @@
+
+
 # 2D-Gaussian-Splatting-Reproduce
 This repository contains the unofficial implementation of the paper ["2D Gaussian Splatting for Geometrically Accurate Radiance Fields"](https://arxiv.org/pdf/2403.17888).
 
@@ -34,7 +36,7 @@ Create a folder to store the dataset
 ```
 mkdir datasets
 ```
-### MpiNeRF360
+### MipNeRF360
 The MipNeRF360 scenes are hosted by the paper authors [here](https://jonbarron.info/mipnerf360/).
 
 After downloading the dataset, you should organize your data like this:
@@ -102,4 +104,4 @@ You will get similar results like this on Mip-NeRF 360 dataset:
 | Ours     | **0.77** | 
 
 # Acknowledgements
-This project is built upon [2DGS](https://surfsplatting.github.io/) and [3DGS](https://github.com/graphdeco-inria/gaussian-splatting). We also borrow some code from [gaussian-opacity-fields](https://github.com/autonomousvision/gaussian-opacity-fields). We thank all the authors for their great work and repos. 
+This project is built upon [2DGS](https://surfsplatting.github.io/) and [3DGS](https://github.com/graphdeco-inria/gaussian-splatting). We also borrow some code from [gaussian-opacity-fields](https://github.com/autonomousvision/gaussian-opacity-fields). We thank all the authors for their great work and repos.
